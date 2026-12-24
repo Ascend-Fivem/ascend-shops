@@ -6,6 +6,7 @@ description 'Allows players to purchase items from various shops around the map'
 version '1.0.0'
 
 shared_scripts {
+    '@ascend-base/bridge/qb/names.lua', -- keep first
     '@PolyZone/client.lua',
     '@PolyZone/BoxZone.lua',
     '@PolyZone/EntityZone.lua',
@@ -25,3 +26,5 @@ client_scripts {
 server_script 'server/main.lua'
 
 file 'json/shops-inventory.json'
+
+provide 'qb-shops'
